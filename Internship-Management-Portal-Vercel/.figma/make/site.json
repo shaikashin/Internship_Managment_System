@@ -1,0 +1,11 @@
+
+{
+  "description": "Centralizes college internships for students, companies, faculty, and administrators with applications, approvals, status tracking, and placement insights.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
